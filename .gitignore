@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Local transcription outputs and temporary audio files
+*_temp.wav
+*.wav
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.txt
+!requirements.txt
+
+# Local IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
